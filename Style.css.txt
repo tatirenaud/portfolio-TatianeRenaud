@@ -1,0 +1,153 @@
+/* =========================
+   GOOGLE FONT: MONTSERRAT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   ESTILO GERAL SIMPLES + PREMIUM
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #f6f2ec, #eaeaea); /* pastel + cinza suave */
+    color: #333;
+    line-height: 1.7;
+    padding-top: 90px;
+}
+
+h1, h2 {
+    color: #222;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* =========================
+   MENU FIXO (versão simples + elegante)
+=========================== */
+header {
+    background: #202020; /* fundo preto simples */
+    padding: 18px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 200;
+    border-bottom: 1px solid #111;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white; /* texto branco */
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #ffcc00; /* hover amarelo simples */
+}
+
+/* =========================
+   SEÇÕES (simples + premium)
+=========================== */
+section {
+    max-width: 900px;
+    background: #ffffffef;
+    margin: 120px auto 40px auto;
+    padding: 38px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+/* =========================
+   LISTAS (simples, mas bonitinhas)
+=========================== */
+ul {
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 6px;
+    padding-left: 10px;
+    border-left: 3px solid #ffcc00;
+}
+
+/* =========================
+   FORMULÁRIO (base simples + estilo premium)
+=========================== */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 12px;
+}
+
+input, textarea {
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #fafafa;
+    transition: all 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #ffcc00;
+    background: #fffbe8;
+    outline: none;
+    box-shadow: 0 0 6px rgba(255, 204, 0, 0.5);
+}
+
+textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+/* =========================
+   BOTÃO (simples + bonito)
+=========================== */
+button {
+    padding: 14px;
+    background: #202020;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-weight: 600;
+}
+
+button:hover {
+    background: #ffcc00;
+    color: #202020;
+    transform: scale(1.03);
+}
+
+/* =========================
+   MENSAGEM DE RETORNO
+=========================== */
+#retorno {
+    margin-top: 10px;
+    font-weight: bold;
+}
